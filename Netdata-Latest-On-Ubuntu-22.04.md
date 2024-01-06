@@ -1,0 +1,48 @@
+Netdata Latest On Ubuntu 22
+ 
+Madmin27 edited this page 1 minute ago · [1 revision](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/Netdata-Latest-On-Ubuntu-22/_history)
+ Pages 2
+Find a page…
+[Home](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki)
+[Netdata Latest On Ubuntu 22](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/Netdata-Latest-On-Ubuntu-22)
+[ Add a custom sidebar](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/_new?wiki%5Bname%5D=_Sidebar)
+Clone this wiki locally
+https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04.wiki.git
+Netdata Latest On Ubuntu 22
+
+ ![](https://i.hizliresim.com/kq4h7vf.png)
+
+Running netdata latest version on ubuntu 22.04
+
+Netdata sunucu izleme yazılımıdır. Netdata ekibi ubuntu 18 üzerine destek vermiyor. Ubuntu 22.04 üzerine yüklemek için Netdata 1.3.1 kullanabiliyorsunuz.
+
+Bu projede, Ubuntu 22.04 veya daha yüksek versiyonlarına, Netdata [en son versiyonu](https://hub.docker.com/r/netdata/netdata/tags) (şimdi 1.44.1) yükleme imkanı bulacaksınız.
+
+Terminale aşağıdaki komutu giriniz
+
+    docker pull netdata/netdata:latest
+sonra da
+
+    docker run -d --name=netdata \
+      --pid=host \
+      --network=host \
+      -v netdataconfig:/etc/netdata \
+     -v netdatalib:/var/lib/netdata \
+      -v netdatacache:/var/cache/netdata \
+      -v /etc/passwd:/host/etc/passwd:ro \
+      -v /etc/group:/host/etc/group:ro \
+      -v /etc/localtime:/etc/localtime:ro \
+      -v /proc:/host/proc:ro \
+      -v /sys:/host/sys:ro \
+      -v /etc/os-release:/host/etc/os-release:ro \
+      -v /var/log:/host/var/log:ro \
+      -v /var/run/docker.sock:/var/run/docker.sock:ro \
+      --restart unless-stopped \
+      --cap-add SYS_PTRACE \
+      --cap-add SYS_ADMIN \
+      --security-opt apparmor=unconfined \
+      netdata/netdata
+
+Şimdi gidip kendi local ip nizden izleyebilirsiniz http://192.168.0.20:19999/ gibi
+
+![Netdata on ubuntu 22.04](https://hizliresim.com/2qys4xy)
