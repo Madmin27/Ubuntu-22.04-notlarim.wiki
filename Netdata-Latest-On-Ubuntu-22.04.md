@@ -48,3 +48,6 @@ Dışarıdan harici ip den izlemek için
     ufw allow 19999 
 ve modemden 19999 portunu açmanız gerekecektir
  ![Netdata on ubuntu 22.04](https://i.hizliresim.com/2qys4xy.png)  
+
+
+Uygulama size email veya [mobil uygulaması](https://play.google.com/store/apps/details?id=cloud.netdata.android&gl=TR) üzerinden bildirim gönderebiliyor
