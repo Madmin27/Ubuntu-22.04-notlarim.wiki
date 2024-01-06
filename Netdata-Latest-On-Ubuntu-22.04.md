@@ -1,5 +1,5 @@
 Netdata Latest On Ubuntu 22
- 
+
 Madmin27 edited this page 1 minute ago · [1 revision](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/Netdata-Latest-On-Ubuntu-22/_history)
  Pages 2
 Find a page…
@@ -44,5 +44,7 @@ sonra da
       netdata/netdata
 
 Şimdi gidip kendi local ip nizden izleyebilirsiniz http://192.168.0.20:19999/ gibi
-
- ![Netdata on ubuntu 22.04](https://hizliresim.com/2qys4xy) ...
+Dışarıdan harici ip den izlemek için 
+    ufw allow 19999 
+ve modemden 19999 portunu açmanız gerekecektir
+ ![Netdata on ubuntu 22.04](https://i.hizliresim.com/2qys4xy.png)  
