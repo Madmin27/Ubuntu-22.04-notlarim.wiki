@@ -45,4 +45,4 @@ sonra da
 
 Şimdi gidip kendi local ip nizden izleyebilirsiniz http://192.168.0.20:19999/ gibi
 
-![Netdata on ubuntu 22.04](https://hizliresim.com/2qys4xy)
+ ![Netdata on ubuntu 22.04](https://hizliresim.com/2qys4xy) ...
