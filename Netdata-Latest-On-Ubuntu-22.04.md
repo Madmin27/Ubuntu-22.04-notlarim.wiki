@@ -1,14 +1,4 @@
-Netdata Latest On Ubuntu 22
-
-Madmin27 edited this page 1 minute ago · [1 revision](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/Netdata-Latest-On-Ubuntu-22/_history)
- Pages 2
-Find a page…
-[Home](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki)
-[Netdata Latest On Ubuntu 22](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/Netdata-Latest-On-Ubuntu-22)
-[ Add a custom sidebar](https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04/wiki/_new?wiki%5Bname%5D=_Sidebar)
-Clone this wiki locally
-https://github.com/Madmin27/Netdata-Latest-On-Ubuntu-22.04.wiki.git
-Netdata Latest On Ubuntu 22
+Running netdata latest version on ubuntu 22.04
 
  ![](https://i.hizliresim.com/kq4h7vf.png)
 
