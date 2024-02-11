@@ -7,7 +7,7 @@ Bu klavuzda yönlendirilecekleriniz:
 4. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
 
 
-1. Ssl kurulumu
+## 1. Ssl kurulumu
 
 Aşağıdaki Komut ile openssl kurun
     
@@ -36,7 +36,7 @@ Sertifika public.crt dosyalarını (/etc/ssl/certs) dizinine kopyalayın.
 
     cp private.key /etc/ssl/private/private.key
 
-2. Nginx kurulumu
+## 2. Nginx kurulumu
 	Bu anlatımda sunucunuzda apache olmadığı, gerek olmadığı veya kaldırdığınız varsayılmıştır.
         Node sunucunuzun işletim versiyonuna göre nginx kurmuş olmanız gerekiyor. Bu adımda ubuntu 22.04 için kurulumu anlatılacak.
 
@@ -68,30 +68,16 @@ Nginx HTTP (v6)            ALLOW       Anywhere (v6)
 
 
 
-Nginx çalışıyor mu kontorl edin
+Nginx çalışıyor mu kontrol edin
 
 		systemctl status nginx
 
 Aşağıdakine benzer bir çıktı almanız lazım
- nginx.service - A high performance web server and a reverse proxy server
-     Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabled)
-     Active: active (running) since Sun 2024-02-11 13:05:39 +03; 42min ago
-       Docs: man:nginx(8)
-    Process: 192319 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exit>
-    Process: 192322 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, statu>
-   Main PID: 192326 (nginx)
-      Tasks: 29 (limit: 57330)
-     Memory: 25.0M
-        CPU: 297ms
-     CGroup: /system.slice/nginx.service
-             ├─192326 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
-             ├─192327 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ">
-             ├─192328 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ">
-             ├─192329 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ">
-             ├─192330 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ">
-             ├─192331 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" 
+![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202024-02-11%20171648.png)
 
 Herşey normal görünüyorsa chrome veya benzeri http://sunucu_ipiniz  ile nginx karşılama sayfasını görmeniz lazım
+![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/indir.jpg)
+
 
 2.1 Nginx domain tanımlama
 
@@ -159,7 +145,7 @@ Hata vermediyse
 
  
 
-Ubuntu Nginx ssl sertifikası yükleme
+## 3. Ubuntu Nginx ssl sertifikası yükleme
 Nginx yüklediyseniz
 
         nano /etc/nginx/nginx.conf
@@ -176,20 +162,23 @@ Nginx yeniden başlatalım
 
       service nginx  restart
 
-Sub Domain yönlendirme
-1. Yöntem
-   Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabbilirsiniz veya
+## 4. Sub Domain yönlendirme
+   1.  Yöntem
+       Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabbilirsiniz veya
    
-2. Domain aldınız, hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve iplerini ilgili alanlara girerek hostinginize yönlendiriyorsunuz.
+   2. Yöntem 
+      Bir Domain aldınız, bir de hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek 
+   hostinginize yönlendiriyorsunuz.
+
    Hosting paneline girip, rpc.domaininiz.com, evm.domaininiz.com, rest.domaininiz.com şeklinde 3 tane sub domain oluşturuyorsunuz.
    A kayıtlarını düzenleme yerine girip bunların ve domaininiz.com olanların vs hepsini, node kurduğunuz sunucu ip si yapıyorsunuz.
-Panelden Dns yeniden başlatıyorsunuz.
+   ns1 ve ns leriniz hosting p si ile kalacak.
 
-10 saat kadar sonra http://domaininiz.com linkine tıkladığınızda node sunucunuzun nginx sayfasına ulaşmanız lazım
+   Panelden Dns yeniden başlatıyorsunuz.
 
+   6 saat kadar sonra http://domaininiz.com linkine tıkladığınızda node sunucunuzun nginx sayfasına ulaşmanız lazım
 
-
-Nginx dosyalarının yapılandırılması
+## 5. Nginx dosyalarının yapılandırılması
 
     nano etc/nginx/sites-available/domaininiz.com
 
@@ -258,3 +247,7 @@ içerisine
 Nginx yeniden başlatalım
 
       service nginx  restart
+
+
+Şimdi rpc.domaininiz.com adresinize girdiğinizde aşağıdaki gibi bir görüntüye ulaşmanız lazım
+![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202024-02-11%20172940.png)
