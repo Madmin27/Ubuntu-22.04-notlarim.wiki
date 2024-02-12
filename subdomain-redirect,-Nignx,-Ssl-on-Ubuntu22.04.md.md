@@ -48,17 +48,18 @@ Sertifika public.crt dosyalarını (/etc/ssl/certs) dizinine kopyalayın.
 Güvenlik duvarı ayarları. Ufw yüklü ise
 
 		sudo ufw app list
-aşağıdaki gibi birr çıktı almanız gerekli
 
 ![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/12.png)
+
+Ufw Güvenlik duvarına Nginx tanıtalım
 
 		sudo ufw allow 'Nginx HTTP'
   kontrol edelim
   		
     sudo ufw status
-Aşağıdaki gibi bir çıktı alacaksınız
-![image](https://github.com/Madmin27/Ubuntu-22.04-notlar-m/assets/94014225/add41e75-aa15-46f8-a7ad-814c92c78c4e)
 
+
+![image](https://github.com/Madmin27/Ubuntu-22.04-notlar-m/assets/94014225/add41e75-aa15-46f8-a7ad-814c92c78c4e)
 
 
 Nginx çalışıyor mu kontrol edin
