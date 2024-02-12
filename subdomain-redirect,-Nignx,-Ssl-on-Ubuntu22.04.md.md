@@ -38,11 +38,13 @@ Sertifika public.crt dosyalarını (/etc/ssl/certs) dizinine kopyalayın.
     cp private.key /etc/ssl/private/private.key
 
 ## 2. Nginx kurulumu
-	Bu anlatımda sunucunuzda apache olmadığı, gerek olmadığı veya kaldırdığınız varsayılmıştır.
-        Node sunucunuzun işletim versiyonuna göre nginx kurmuş olmanız gerekiyor. Bu adımda ubuntu 22.04 için kurulumu anlatılacak.
+      
+  Bu anlatımda sunucunuzda apache olmadığı, gerek olmadığı veya kaldırdığınız varsayılmıştır.
+  Node sunucunuzun işletim versiyonuna göre nginx kurmuş olmanız gerekiyor. Bu adımda ubuntu 22.04 için kurulumu anlatılacak.
 
 		sudo apt update
 		sudo apt install nginx
+
 Güvenlik duvarı ayarları. Ufw yüklü ise
 
 		sudo ufw app list
