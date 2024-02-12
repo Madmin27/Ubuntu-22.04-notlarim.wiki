@@ -167,12 +167,13 @@ Nginx yeniden başlatalım
        Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabbilirsiniz veya
    
    2. Yöntem 
-      Bir Domain aldınız, bir de hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek 
-   hostinginize yönlendiriyorsunuz.
+   Bir Domain aldınız, bir de dışarıdan hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek hostinginize yönlendiriyorsunuz.
 
-   Hosting paneline girip, rpc.domaininiz.com, evm.domaininiz.com, rest.domaininiz.com şeklinde 3 tane sub domain oluşturuyorsunuz.
-   A kayıtlarını düzenleme yerine girip bunların ve domaininiz.com olanların vs hepsini, node kurduğunuz sunucu ip si yapıyorsunuz.
-   ns1 ve ns leriniz hosting p si ile kalacak.
+  Burada mantık, dış hostingi domain ile sunucu arasında köprü olarak kullanmak.
+   
+ Hosting paneline girip, rpc.domaininiz.com, evm.domaininiz.com, rest.domaininiz.com şeklinde 3 tane sub domain oluşturuyorsunuz.
+ A kayıtlarını düzenleme yerine girip bunların ve domaininiz.com olanların vs hepsini, node kurduğunuz sunucu ip si yapıyorsunuz.
+ ns1 ve ns leriniz hosting p si ile kalacak.
 
    Panelden Dns yeniden başlatıyorsunuz.
 
