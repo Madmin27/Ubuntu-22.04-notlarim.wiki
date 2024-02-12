@@ -57,14 +57,7 @@ aşağıdaki gibi birr çıktı almanız gerekli
   		
     sudo ufw status
 Aşağıdaki gibi bir çıktı alacaksınız
- OutputStatus: active
-
-To                         Action      From
---                         ------      ----
-OpenSSH                    ALLOW       Anywhere                  
-Nginx HTTP                 ALLOW       Anywhere                  
-OpenSSH (v6)               ALLOW       Anywhere (v6)             
-Nginx HTTP (v6)            ALLOW       Anywhere (v6)
+![image](https://github.com/Madmin27/Ubuntu-22.04-notlar-m/assets/94014225/add41e75-aa15-46f8-a7ad-814c92c78c4e)
 
 
 
