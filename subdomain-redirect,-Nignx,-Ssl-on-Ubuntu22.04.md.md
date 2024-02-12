@@ -31,6 +31,7 @@ Sertifika public.crt dosyalarını (/etc/ssl/certs) dizinine kopyalayın.
     
     cp public.crt /etc/ssl/certs/public.crt
     cp csr.pem /etc/ssl/certs/csr.pem
+    cp private.key /etc/ssl/private/private.key
     
 Özel anahtar private.key dosyasını  (/etc/ssl/private) dizinine kopyalayın.
 
