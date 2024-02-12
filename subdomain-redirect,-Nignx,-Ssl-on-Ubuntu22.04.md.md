@@ -49,11 +49,8 @@ Güvenlik duvarı ayarları. Ufw yüklü ise
 
 		sudo ufw app list
 aşağıdaki gibi birr çıktı almanız gerekli
-OutputAvailable applications:
-  Nginx Full
-  Nginx HTTP
-  Nginx HTTPS
-  OpenSSH
+
+![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/12.png)
 
 		sudo ufw allow 'Nginx HTTP'
   kontrol edelim
