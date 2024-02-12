@@ -128,7 +128,7 @@ Ufak bir ayar kaldı
 
 	sudo nano /etc/nginx/nginx.conf
 
- aşağıdaki değeri bulup değiştirin
+ aşağıdaki değeri bulup başındaki # işaretini kaldırın
  
  	http {
     ...
@@ -191,7 +191,6 @@ içerisine
        include snippets/self-signed.conf;
        include snippets/ssl-params.conf;
        server_name domaininiz.com www.domaininiz.com;
-       server_name sunucu_ipniz;
        root /var/www/domaininiz.com;
        index index.html;
     location / {
@@ -205,45 +204,40 @@ içerisine
        include snippets/self-signed.conf;
        include snippets/ssl-params.conf;
        server_name rpc.domaininiz.com;
-       server_name sunucu_ipniz;
 
         location / {
             proxy_pass http://localhost:26657;
         }   
     }
 
+    server {
+       listen 443 ssl;
+       listen [::]:443 ssl;
+       include snippets/self-signed.conf;
+       include snippets/ssl-params.conf;
+       server_name rest.domaininiz.com;
+
+        location / {
+            proxy_pass http://localhost:1317;
+        }   
+    }
+    server {
+       listen 443 ssl;
+       listen [::]:443 ssl;
+       include snippets/self-signed.conf;
+       include snippets/ssl-params.conf;
+       server_name evm.domaininiz.com;
+
+        location / {
+            proxy_pass http://localhost:8545;
+        }   
+    }
 aynısını bu defa da sites-enabled/domaininiz.com
     
     nano etc/nginx/sites-enabled/domaininiz.com
 
-içerisine
+içerisine yukarıdakilerin aynısını girin
 
-    server {
-       listen 443 ssl;
-       listen [::]:443 ssl;
-       include snippets/self-signed.conf;
-       include snippets/ssl-params.conf;
-       server_name domaininiz.com www.domaininiz.com;
-       server_name sunucu_ipniz;
-       root /var/www/domaininiz.com;
-       index index.html;
-    location / {
-               try_files $uri $uri/ =404;
-       }
-    }
-
-    server {
-       listen 443 ssl;
-       listen [::]:443 ssl;
-       include snippets/self-signed.conf;
-       include snippets/ssl-params.conf;
-       server_name rpc.domaininiz.com;
-       server_name sunucu_ipniz;
-
-        location / {
-            proxy_pass http://localhost:26657;
-        }   
-    }
 
 Nginx yeniden başlatalım
 
