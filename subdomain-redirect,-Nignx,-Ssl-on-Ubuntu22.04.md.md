@@ -191,6 +191,17 @@ içerisine
                try_files $uri $uri/ =404;
        }
     }
+    server {
+       listen 443 ssl;
+       listen [::]:443 ssl;
+       include snippets/self-signed.conf;
+       include snippets/ssl-params.conf;
+       server_name stark.domaininiz.com;
+
+    location / {
+        proxy_pass http://localhost:4000;
+    }   
+    }
 
     server {
        listen 443 ssl;
@@ -199,11 +210,10 @@ içerisine
        include snippets/ssl-params.conf;
        server_name rpc.domaininiz.com;
 
-        location / {
-            proxy_pass http://localhost:26657;
-        }   
+    location / {
+        proxy_pass http://localhost:26657;
+    }   
     }
-
     server {
        listen 443 ssl;
        listen [::]:443 ssl;
@@ -211,9 +221,9 @@ içerisine
        include snippets/ssl-params.conf;
        server_name rest.domaininiz.com;
 
-        location / {
-            proxy_pass http://localhost:1317;
-        }   
+    location / {
+        proxy_pass http://localhost:1317;
+    }   
     }
     server {
        listen 443 ssl;
@@ -222,10 +232,27 @@ içerisine
        include snippets/ssl-params.conf;
        server_name evm.domaininiz.com;
 
-        location / {
-            proxy_pass http://localhost:8545;
-        }   
+    location / {
+        proxy_pass http://localhost:8545;
+    }   
     }
+
+    server {
+    listen 80;
+    listen [::]:80;
+	root /var/www/domaininiz.com;
+	index index.html;
+    server_name domaininiz.com www.domaininiz.com;
+
+    return 301 https://domaininiz.com;
+    }
+    server {
+     listen 80;
+     listen [::]:80;
+
+     return 301 https://46.196.214.35;
+    }
+
 aynısını bu defa da sites-enabled/domaininiz.com
     
     nano etc/nginx/sites-enabled/domaininiz.com
