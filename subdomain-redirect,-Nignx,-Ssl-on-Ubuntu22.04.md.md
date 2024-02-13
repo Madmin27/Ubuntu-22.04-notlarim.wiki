@@ -157,8 +157,8 @@ aşağıdaki komutu girip
     sudo nano /etc/nginx/snippets/self-signed.conf
 
 içerisine
-    ssl_certificate /etc/ssl/certs/nginx-selfsigned.crt;
-    ssl_certificate_key /etc/ssl/private/nginx-selfsigned.key;
+    ssl_certificate /etc/ssl/certs/public.crt;
+    ssl_certificate_key /etc/ssl/private/private.key;
 
 aşağıdaki komutu girip
     sudo nano /etc/nginx/snippets/ssl-params.conf
