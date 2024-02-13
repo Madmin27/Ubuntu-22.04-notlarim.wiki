@@ -53,7 +53,7 @@ Güvenlik duvarı ayarları. Ufw yüklü ise
 
 Ufw Güvenlik duvarına Nginx tanıtalım
 
-		sudo ufw allow 'Nginx HTTP'
+		sudo ufw allow 'Nginx Full'
   kontrol edelim
   		
     sudo ufw status
