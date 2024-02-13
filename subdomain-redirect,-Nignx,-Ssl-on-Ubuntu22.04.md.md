@@ -61,6 +61,7 @@ Ufw Güvenlik duvarına Nginx tanıtalım
 
 ![image](https://github.com/Madmin27/Ubuntu-22.04-notlar-m/assets/94014225/add41e75-aa15-46f8-a7ad-814c92c78c4e)
 
+    systemctl status nginx
 
 Nginx çalışıyor mu kontrol edin
 
