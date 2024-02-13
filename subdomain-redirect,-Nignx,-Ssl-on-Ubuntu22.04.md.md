@@ -116,7 +116,7 @@ Herşey normal görünüyorsa chrome veya benzeri http://sunucu_ipiniz  ile ngin
 
  Dosyayı etkinleştirin
 
- 	udo ln -s /etc/nginx/sites-available/domaininiz.com /etc/nginx/sites-enabled/
+ 	sudo ln -s /etc/nginx/sites-available/domaininiz.com /etc/nginx/sites-enabled/
   
 Ufak bir ayar kaldı
 
@@ -275,11 +275,12 @@ içerisine
      return 301 https://46.196.214.35;
     }
 
-aynısını bu defa da sites-enabled/domaininiz.com
+Yukarıdakini kaydettikten sonra sites-enabled/domaininiz.com içerisine bakın otomatik olarak onu da yeniliyor olması lazım
+Yenilemiyorsa elle girmeniz gerek 
     
     nano etc/nginx/sites-enabled/domaininiz.com
 
-içerisine yukarıdakilerin aynısını girin
+içerisine yukarıdakilerin aynısını çıkmıyorsa elle girin
 
 
 Nginx yeniden başlatalım
