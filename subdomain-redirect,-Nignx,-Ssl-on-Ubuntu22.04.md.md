@@ -224,17 +224,6 @@ içerisine
                try_files $uri $uri/ =404;
        }
     }
-    server {
-       listen 443 ssl;
-       listen [::]:443 ssl;
-       include snippets/self-signed.conf;
-       include snippets/ssl-params.conf;
-       server_name stark.domaininiz.com;
-
-    location / {
-        proxy_pass http://localhost:4000;
-    }   
-    }
 
     server {
        listen 443 ssl;
