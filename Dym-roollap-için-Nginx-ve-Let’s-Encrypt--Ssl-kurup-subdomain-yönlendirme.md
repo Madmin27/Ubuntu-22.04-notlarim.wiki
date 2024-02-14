@@ -34,7 +34,8 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 
 ## 3. Nginx konfigüre edelim
 
-Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız `sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
+Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız 
+`sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
@@ -57,9 +58,11 @@ Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
 
 Aşağıdaki komutu girerek, dosyayı klonlayalım
+
 `sudo ln -s /etc/nginx/sites-available/domaininiz.com.conf /etc/nginx/sites-enabled/domaininiz.com.conf`
 
 `nginx -t` girince aşağıdaki çıktıyı almanız lazım
+
 _nginx: the configuration file /etc/nginx/nginx.conf syntax is ok_
 _nginx: configuration file /etc/nginx/nginx.conf test is successful_
 
@@ -71,6 +74,7 @@ _nginx: configuration file /etc/nginx/nginx.conf test is successful_
 Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına ulaşıyorsanız
 
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf` ile içine girerek aşağıdakileri ekleyin.
+
 _server {_
        _listen 80 ssl;_
        _listen [::]:80 ssl;_
