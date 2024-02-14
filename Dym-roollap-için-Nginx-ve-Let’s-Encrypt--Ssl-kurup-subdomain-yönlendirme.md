@@ -75,33 +75,33 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
 
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf` ile içine girerek aşağıdakileri ekleyin.
 
-_server {_
-       _listen 80 ssl;_
-       _listen [::]:80 ssl;_
-       _server_name rpc.minenn.com.tr;_
+    server {
+       listen 80 ssl;
+       listen [::]:80 ssl;
+       server_name rpc.minenn.com.tr;
 
-    _location / {_
-        _proxy_pass http://localhost:26657;_
-    _}   _
-_}_
-_server {_
-       _listen 80 ssl;_
-       _listen [::]:80 ssl;_
-       _server_name rest.domaininiz.com;_
+    location / {
+        proxy_pass http://localhost:26657;
+    }   
+    }
+    server {
+       listen 80 ssl;
+       listen [::]:80 ssl;
+       server_name rest.domaininiz.com;
 
-    _location / {_
-        _proxy_pass http://localhost:1317;_
-    _}   _
-_}_
-_server {_
-       _listen 80 ssl;_
-       _listen [::]:80 ssl;_
-       _server_name evm.domaininiz.com;_
+    location / {
+        proxy_pass http://localhost:1317;
+    }  
+    }
+    server {
+       listen 80 ssl;
+       listen [::]:80 ssl;
+       server_name evm.domaininiz.com;
 
-    _location / {_
-        _proxy_pass http://localhost:8545;_
-    _}   _
-_}_
+    location / {
+        proxy_pass http://localhost:8545;
+    }   
+    }
 
 altına ekleyin. Birazdan certbot bunları değiştirecek.
 
