@@ -114,13 +114,18 @@ Aşağıdaki komutun kendi domain ve subdomainlerinize uygun olması önemli
 Aşağıdaki gibi bir çıktı alacaksınız
 ![image](https://github.com/Madmin27/Ubuntu-22.04-notlarim/assets/94014225/0b370500-f3df-483b-990d-eabfb9643a24)
 
-_hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun alt satırında geçen `certbot install --cert-name domaininiz.com.tr-0001` gibi komutu tekrar girin._
+_hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun alt satırında geçen 
+`certbot install --cert-name domaininiz.com.tr-0001` gibi komutu tekrar girin._
+
 `service nginx  restart`
 
 ## 4. Sub Domain yönlendirme
-# 1.Yöntem: Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabilirsiniz veya
 
-# 2:Yöntem: Bir Domain aldınız, bir de dışarıdan hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek hostinginize yönlendiriyorsunuz.
+# 1.Yöntem: 
+Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabilirsiniz veya
+
+# 2:Yöntem: 
+Bir Domain aldınız, bir de dışarıdan hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek hostinginize yönlendiriyorsunuz.
 
 Burada mantık, dış hostingi domain ile sunucu arasında köprü olarak kullanmak.
 
