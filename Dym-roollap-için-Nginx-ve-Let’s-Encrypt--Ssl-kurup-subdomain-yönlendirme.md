@@ -38,22 +38,23 @@ Aşağıdaki komutu girip, kendi domain adınızla conf dosyası oluşturacağı
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
-`server {`
-        `listen 80;`
 
-        `root /var/www/html;`
-        `index index.html index.htm index.nginx-debian.html;`
+`server {
+        listen 80;
 
-        `server_name domaininiz.com www.domaininiz.com;`
+        root /var/www/html;
+        index index.html index.htm index.nginx-debian.html;
 
-        `location / {`
-                `try_files $uri $uri/ =404;`
-        `}`
+        server_name domaininiz.com www.domaininiz.com;
 
-        `error_log /var/log/nginx/domaininiz.com.error;`
-        `access_log /var/log/nginx/domaininiz.com.access;`
+        location / {
+                try_files $uri $uri/ =404;
+        }
 
-`}`
+        error_log /var/log/nginx/domaininiz.com.error;
+        access_log /var/log/nginx/domaininiz.com.access;
+
+}`
 
 Aşağıdaki komutu girerek, dosyayı klonlayalım
 `sudo ln -s /etc/nginx/sites-available/domaininiz.com.conf /etc/nginx/sites-enabled/domaininiz.com.conf`
