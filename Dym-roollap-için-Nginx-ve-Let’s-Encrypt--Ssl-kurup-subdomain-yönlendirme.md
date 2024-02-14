@@ -39,8 +39,6 @@ Aşağıdaki komutu girip, kendi domain adınızla conf dosyası oluşturacağı
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
- `
-
 
     server {
         listen 80;
@@ -57,7 +55,7 @@ Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
         error_log /var/log/nginx/domaininiz.com.error;
         access_log /var/log/nginx/domaininiz.com.access;
     }
-`
+
 
 Aşağıdaki komutu girerek, dosyayı klonlayalım
 `sudo ln -s /etc/nginx/sites-available/domaininiz.com.conf /etc/nginx/sites-enabled/domaininiz.com.conf`
