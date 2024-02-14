@@ -136,7 +136,8 @@ Panelden Dns yeniden başlatıyorsunuz.
 6 saat kadar sonra http://domaininiz.com/ linkine tıkladığınızda node sunucunuzun nginx sayfasına ulaşmanız lazım
 
 Şimdi rpc.domaininiz.com adresinize girdiğinizde aşağıdaki gibi bir görüntüye ulaşmanız lazım 
-`https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202024-02-11%20172940.png`
+
+![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202024-02-11%20172940.png)
 
 
 
