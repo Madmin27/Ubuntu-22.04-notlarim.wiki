@@ -29,13 +29,12 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 
 2. Let’s Encrypt  Ssl kurulumu
 `sudo apt install certbot python3-certbot-nginx`
-`certbot --version`
-certbot 1.21.0 gibi versiyon numarasını görmeniz lazım
+
+`certbot --version` _certbot 1.21.0_ gibi versiyon numarasını görmeniz lazım
 
 ## 3. Nginx konfigüre edelim
 
-Aşağıdaki komutu girip, kendi domain adınızla conf dosyası oluşturacağız
-`sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
+Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız `sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
