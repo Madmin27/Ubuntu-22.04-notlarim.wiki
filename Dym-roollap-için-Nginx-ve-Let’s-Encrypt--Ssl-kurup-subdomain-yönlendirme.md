@@ -39,7 +39,9 @@ Aşağıdaki komutu girip, kendi domain adınızla conf dosyası oluşturacağı
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
- `server {
+ `
+server {
+
         listen 80;
 
         root /var/www/html;
