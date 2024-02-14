@@ -42,8 +42,8 @@ Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
  `
 
 
-        server {
-listen 80;
+    server {
+        listen 80;
 
         root /var/www/html;
         index index.html index.htm index.nginx-debian.html;
@@ -56,7 +56,7 @@ listen 80;
 
         error_log /var/log/nginx/domaininiz.com.error;
         access_log /var/log/nginx/domaininiz.com.access;
-}
+    }
 `
 
 Aşağıdaki komutu girerek, dosyayı klonlayalım
