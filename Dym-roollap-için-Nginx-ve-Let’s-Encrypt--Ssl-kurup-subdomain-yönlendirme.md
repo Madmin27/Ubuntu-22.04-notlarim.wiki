@@ -78,7 +78,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
     server {
        listen 80 ssl;
        listen [::]:80 ssl;
-       server_name rpc.minenn.com.tr;
+       server_name rpc.domaininiz.com;
 
     location / {
         proxy_pass http://localhost:26657;
