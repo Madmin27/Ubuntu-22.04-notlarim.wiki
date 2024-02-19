@@ -1,8 +1,10 @@
 Bu klavuzda tarif edilecekler:
 
-1. Node sunucunuza Nginx kurulumu
+1. Nginx kurulumu
 
-2. Node sunucunuza Let’s Encrypt SSL kurulumu
+2. Let’s Encrypt SSL kurulumu
+
+3. Nginx Ssl Konfigürasyonu
 
 3. Domain alımı, hosting kiralamanız
 
@@ -28,6 +30,7 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 # 1.1 Nginx konfigüre edelim
 
 Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız 
+
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
 
 Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
@@ -56,15 +59,16 @@ Aşağıdaki komutu girerek, dosyayı klonlayalım
 
 `nginx -t` girince aşağıdaki çıktıyı almanız lazım
 
-_nginx: the configuration file /etc/nginx/nginx.conf syntax is ok_
-_nginx: configuration file /etc/nginx/nginx.conf test is successful_
+`_nginx: the configuration file /etc/nginx/nginx.conf syntax is ok_`
+`_nginx: configuration file /etc/nginx/nginx.conf test is successful_`
 
 `systemctl restart nginx` diyerek nginx başlatalım
 
 ## 2. Let’s Encrypt  Ssl kurulumu
 `sudo apt install certbot python3-certbot-nginx`
 
-`certbot --version` _certbot 1.21.0_ gibi versiyon numarasını görmeniz lazım
+`certbot --version`
+ `_certbot 1.21.0_ gibi` versiyon numarasını görmeniz lazım
 
 ## 4 Nginx Ssl Bağlanması
 
