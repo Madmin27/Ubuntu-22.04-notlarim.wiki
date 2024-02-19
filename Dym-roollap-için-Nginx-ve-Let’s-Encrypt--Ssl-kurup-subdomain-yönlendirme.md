@@ -2,13 +2,11 @@ Bu klavuzda tarif edilecekler:
 
 1. Node sunucunuza Nginx kurulumu
 
-2. Nginx SSL konfigüre edelim
+2. Node sunucunuza Let’s Encrypt SSL kurulumu
 
-3. Node sunucunuza Let’s Encrypt SSL kurulumu
+3. Domain alımı, hosting kiralamanız
 
-4. Domain alımı, hosting kiralamanız
-
-5. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
+4. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
 
 
 ## 1. Nginx Kurulumu
@@ -27,7 +25,7 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 ![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/indir.jpg)
 
 
-## 3. Nginx konfigüre edelim
+# 1.1 Nginx konfigüre edelim
 
 Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız 
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf`
@@ -54,7 +52,7 @@ Açılan sayfaya bunları girin ve Ctrl + X sonra Y tıklayarak kaydedin
 
 Aşağıdaki komutu girerek, dosyayı klonlayalım
 
-`sudo ln -s /etc/nginx/sites-available/domaininiz.com.conf /etc/nginx/sites-enabled/domaininiz.com.conf`
+ `sudo ln -s /etc/nginx/sites-available/domaininiz.com.conf /etc/nginx/sites-enabled/domaininiz.com.conf`
 
 `nginx -t` girince aşağıdaki çıktıyı almanız lazım
 
