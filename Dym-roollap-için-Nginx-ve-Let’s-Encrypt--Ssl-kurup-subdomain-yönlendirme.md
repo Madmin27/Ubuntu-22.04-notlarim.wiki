@@ -1,10 +1,10 @@
 Bu klavuzda tarif edilecekler:
 
-1. Node sunucunuza Let’s Encrypt SSL kurulumu
+1. Node sunucunuza Nginx kurulumu
 
-2. Node sunucunuza Nginx kurulumu
+2. Node sunucunuza Let’s Encrypt SSL kurulumu
 
-3. Nginx konfigüre edelim
+3. Nginx SSL konfigüre edelim
 
 4. Domain alımı, hosting kiralamanız
 
@@ -27,7 +27,7 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 ![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/indir.jpg)
 
 
-2. Let’s Encrypt  Ssl kurulumu
+## 2. Let’s Encrypt  Ssl kurulumu
 `sudo apt install certbot python3-certbot-nginx`
 
 `certbot --version` _certbot 1.21.0_ gibi versiyon numarasını görmeniz lazım
