@@ -59,8 +59,9 @@ Aşağıdaki komutu girerek, dosyayı klonlayalım
 
 `nginx -t` girince aşağıdaki çıktıyı almanız lazım
 
-`_nginx: the configuration file /etc/nginx/nginx.conf syntax is ok_`
-`_nginx: configuration file /etc/nginx/nginx.conf test is successful_`
+> nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+
+> nginx: configuration file /etc/nginx/nginx.conf test is successful
 
 `systemctl restart nginx` diyerek nginx başlatalım
 
@@ -113,15 +114,20 @@ Aşağıdaki gibi bir çıktı alacaksınız
 ![image](https://github.com/Madmin27/Ubuntu-22.04-notlarim/assets/94014225/0b370500-f3df-483b-990d-eabfb9643a24)
 
 _hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun alt satırında geçen 
+
 `certbot install --cert-name domaininiz.com.tr-0001` gibi komutu tekrar girin._
 
 `service nginx  restart`
 
 # 4. Domain Alıp Sunucunuza Yönlendirme
 > Bir domain satın alacaksınız. domaininiz.com  gibi veya tr uzantlı vs farketmez. En uygun ve akılda kalıcı.
+
 > Bir hosting kiralayacaksınız. Subdomain açma ve ip yönlendirme paneli olmalı veya kendileri yapmalı
+
 > Domain adınızın Ns ip lerini, hostinginizde size verilen ip ye yönlendirecekiniz.
+
 > Hosting panelinizde domaininiz.com tanımlamalısınız
+
 > Birkaç saat sonra Domaininiz.com tıkladığınızda hostinginizde bir yerler açılmalı
 
 # 5. Sub Domain yönlendirme
