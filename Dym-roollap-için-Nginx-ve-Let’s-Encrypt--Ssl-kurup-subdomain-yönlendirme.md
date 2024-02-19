@@ -11,7 +11,7 @@ Bu klavuzda tarif edilecekler:
 5. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
 
 
-## 1. Nginx Kurulumu
+# 1. Nginx Kurulumu
 `sudo apt update && sudo apt upgrade -y`
 
 `sudo apt install nginx`
@@ -27,7 +27,7 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 ![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/indir.jpg)
 
 
-# 1.1 Nginx konfigüre edelim
+### 1.1 Nginx konfigüre edelim
 
 Bu komutu girip, kendi domain adınızla conf dosyası oluşturacağız 
 
@@ -64,13 +64,13 @@ Aşağıdaki komutu girerek, dosyayı klonlayalım
 
 `systemctl restart nginx` diyerek nginx başlatalım
 
-## 2. Let’s Encrypt  Ssl kurulumu
+# 2. Let’s Encrypt  Ssl kurulumu
 `sudo apt install certbot python3-certbot-nginx`
 
 `certbot --version`
  `_certbot 1.21.0_ gibi` versiyon numarasını görmeniz lazım
 
-## 3 Nginx Ssl Bağlanması
+# 3 Nginx Ssl Bağlanması
 
 Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına ulaşıyorsanız
 
@@ -117,14 +117,14 @@ _hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun a
 
 `service nginx  restart`
 
-# 4  Domain alıp Sunucunuza Yönlendirme
+# 4. Domain Alıp Sunucunuza Yönlendirme
 > Bir domain satın alacaksınız. domaininiz.com  gibi veya tr uzantlı vs farketmez. En uygun ve akılda kalıcı.
 > Bir hosting kiralayacaksınız. Subdomain açma ve ip yönlendirme paneli olmalı veya kendileri yapmalı
 > Domain adınızın Ns ip lerini, hostinginizde size verilen ip ye yönlendirecekiniz.
 > Hosting panelinizde domaininiz.com tanımlamalısınız
 > Birkaç saat sonra Domaininiz.com tıkladığınızda hostinginizde bir yerler açılmalı
 
-## 4. Sub Domain yönlendirme
+# 5. Sub Domain yönlendirme
 
 
 ### 1.Yöntem: 
