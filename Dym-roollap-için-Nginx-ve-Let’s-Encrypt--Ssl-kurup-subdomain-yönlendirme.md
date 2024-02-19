@@ -76,8 +76,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
 `sudo nano /etc/nginx/sites-available/domaininiz.com.conf` ile içine girerek aşağıdakileri ekleyin.
 
     server {
-       listen 80 ssl;
-       listen [::]:80 ssl;
+       listen 80;
        server_name rpc.domaininiz.com;
 
     location / {
@@ -85,8 +84,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
     }   
     }
     server {
-       listen 80 ssl;
-       listen [::]:80 ssl;
+       listen 80;
        server_name rest.domaininiz.com;
 
     location / {
@@ -94,8 +92,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
     }  
     }
     server {
-       listen 80 ssl;
-       listen [::]:80 ssl;
+       listen 80;
        server_name evm.domaininiz.com;
 
     location / {
