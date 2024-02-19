@@ -6,9 +6,9 @@ Bu klavuzda tarif edilecekler:
 
 3. Nginx Ssl Konfigürasyonu
 
-3. Domain alımı, hosting kiralamanız
+4. Domain alımı, hosting kiralamanız
 
-4. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
+5. Hostinginiz üzerinden sub domainler açıp, node sunucunuza yönlendirmeniz.
 
 
 ## 1. Nginx Kurulumu
@@ -70,7 +70,7 @@ Aşağıdaki komutu girerek, dosyayı klonlayalım
 `certbot --version`
  `_certbot 1.21.0_ gibi` versiyon numarasını görmeniz lazım
 
-## 4 Nginx Ssl Bağlanması
+## 3 Nginx Ssl Bağlanması
 
 Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına ulaşıyorsanız
 
@@ -103,7 +103,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
 
 altına ekleyin. Birazdan certbot bunları değiştirecek.
 
-4.1   Aşağıdaki komutu girerek ngix'de kullanılacak Sertifikamızı oluşturup, nginx içerisine adapte edeceğiz.
+### 3.1   Aşağıdaki komutu girerek ngix'de kullanılacak Sertifikamızı oluşturup, nginx içerisine adapte edeceğiz.
 Bu sırada sizden email vs soracak, onaylayarak işlemlerin bitmesini bekleyin.
 Aşağıdaki komutun kendi domain ve subdomainlerinize uygun olması önemli 
 
@@ -117,12 +117,20 @@ _hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun a
 
 `service nginx  restart`
 
-## 5. Sub Domain yönlendirme
+# 4  Domain alıp Sunucunuza Yönlendirme
+> Bir domain satın alacaksınız. domaininiz.com  gibi veya tr uzantlı vs farketmez. En uygun ve akılda kalıcı.
+> Bir hosting kiralayacaksınız. Subdomain açma ve ip yönlendirme paneli olmalı veya kendileri yapmalı
+> Domain adınızın Ns ip lerini, hostinginizde size verilen ip ye yönlendirecekiniz.
+> Hosting panelinizde domaininiz.com tanımlamalısınız
+> Birkaç saat sonra Domaininiz.com tıkladığınızda hostinginizde bir yerler açılmalı
 
-# 1.Yöntem: 
+## 4. Sub Domain yönlendirme
+
+
+### 1.Yöntem: 
 Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabilirsiniz veya
 
-# 2:Yöntem: 
+### 2.Yöntem: 
 Bir Domain aldınız, bir de dışarıdan hosting aldınız. Domain aldığınız yerden ns1 leri hostinginize sorarak isimlerini ve ip lerini ilgili alanlara girerek hostinginize yönlendiriyorsunuz.
 
 Burada mantık, dış hostingi domain ile sunucu arasında köprü olarak kullanmak.
