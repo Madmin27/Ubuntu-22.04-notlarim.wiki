@@ -2,9 +2,9 @@ Bu klavuzda tarif edilecekler:
 
 1. Node sunucunuza Nginx kurulumu
 
-2. Node sunucunuza Let’s Encrypt SSL kurulumu
+2. Nginx SSL konfigüre edelim
 
-3. Nginx SSL konfigüre edelim
+3. Node sunucunuza Let’s Encrypt SSL kurulumu
 
 4. Domain alımı, hosting kiralamanız
 
@@ -26,11 +26,6 @@ Buraya kadar tamamsa http://sunucu_ipiniz ile nginx karşılama sayfasını gör
 
 ![](https://raw.githubusercontent.com/Madmin27/Ubuntu-22.04-notlar-m/main/indir.jpg)
 
-
-## 2. Let’s Encrypt  Ssl kurulumu
-`sudo apt install certbot python3-certbot-nginx`
-
-`certbot --version` _certbot 1.21.0_ gibi versiyon numarasını görmeniz lazım
 
 ## 3. Nginx konfigüre edelim
 
@@ -68,8 +63,12 @@ _nginx: configuration file /etc/nginx/nginx.conf test is successful_
 
 `systemctl restart nginx` diyerek nginx başlatalım
 
+## 2. Let’s Encrypt  Ssl kurulumu
+`sudo apt install certbot python3-certbot-nginx`
 
-# 3.1 Nginx Ssl Bağlanması
+`certbot --version` _certbot 1.21.0_ gibi versiyon numarasını görmeniz lazım
+
+## 4 Nginx Ssl Bağlanması
 
 Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına ulaşıyorsanız
 
@@ -102,7 +101,7 @@ Buraya kadar geldiniz ve http://domaininiz.com ile nginx karşılama sayfasına 
 
 altına ekleyin. Birazdan certbot bunları değiştirecek.
 
-3.2   Aşağıdaki komutu girerek ngix'de kullanılacak Sertifikamızı oluşturup, nginx içerisine adapte edeceğiz.
+4.1   Aşağıdaki komutu girerek ngix'de kullanılacak Sertifikamızı oluşturup, nginx içerisine adapte edeceğiz.
 Bu sırada sizden email vs soracak, onaylayarak işlemlerin bitmesini bekleyin.
 Aşağıdaki komutun kendi domain ve subdomainlerinize uygun olması önemli 
 
@@ -116,7 +115,7 @@ _hata verirse! hata logunu okuyup, 3.1 dekileri kontrol edin ve uyarı logunun a
 
 `service nginx  restart`
 
-## 4. Sub Domain yönlendirme
+## 5. Sub Domain yönlendirme
 
 # 1.Yöntem: 
 Node sunucunuza cpanel, plesk, cwp benzeri bir panel kurabilirsiniz veya
