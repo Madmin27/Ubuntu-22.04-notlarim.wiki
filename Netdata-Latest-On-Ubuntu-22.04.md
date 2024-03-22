@@ -6,7 +6,7 @@ Running netdata latest version on ubuntu 22.04
 
 Netdata sunucu izleme yazılımıdır. Netdata ekibi ubuntu 18 üzerine destek vermiyor. Ubuntu 22.04 üzerine yüklemek için Netdata 1.3.1 kullanabiliyorsunuz.
 
-Bu projede, Ubuntu 22.04 veya daha yüksek versiyonlarına, Netdata [en son versiyonu](https://hub.docker.com/r/netdata/netdata/tags) (şimdi 1.44.1) yükleme imkanı bulacaksınız.
+Bu projede, Ubuntu 22.04 veya daha yüksek versiyonlarına, Netdata [en son versiyonu](https://hub.docker.com/r/netdata/netdata/tags) (şimdi 1.45) yükleme imkanı bulacaksınız.
 
 Terminale aşağıdaki komutu giriniz
 
@@ -36,7 +36,7 @@ sonra da
 Şimdi gidip kendi local ip nizden izleyebilirsiniz http://192.168.0.20:19999/ gibi
 Dışarıdan harici ip den izlemek için 
     ufw allow 19999 
-ve modemden 19999 portunu açmanız gerekecektir
+ve modem ise 19999 portunu açmanız gerekecektir
  ![Netdata on ubuntu 22.04](https://i.hizliresim.com/2qys4xy.png)  
 
 
